@@ -219,7 +219,4 @@ app.post('/api/solve', upload.single('image'), async (req, res) => {
     }
 });
 
-// تشغيل الخادم
-app.listen(PORT, () => {
-    console.log(`✅ App is running! Open your browser at: http://localhost:${PORT}`);
-});
+module.exports = app;   
